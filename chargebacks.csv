@@ -1,0 +1,44 @@
+chargeback_id,txn_id,chargeback_date,reason,amount
+1,13,2025-03-19,Unauthorized,5499
+2,18,2025-06-07,Unauthorized,3799
+3,63,2025-05-11,Item not received,799
+4,106,2025-06-14,Duplicate billing,1198
+5,125,2025-05-03,Item not received,1598
+6,134,2025-03-27,Unauthorized,10998
+7,173,2025-04-08,Unauthorized,3799
+8,181,2025-06-25,Duplicate billing,299
+9,183,2025-05-24,Item not received,599
+10,254,2025-02-13,Unauthorized,3799
+11,330,2025-03-11,Unauthorized,5499
+12,343,2025-06-05,Unauthorized,7598
+13,366,2025-05-05,Unauthorized,3799
+14,387,2025-06-18,Unauthorized,2598
+15,419,2025-02-27,Item not received,599
+16,422,2025-04-21,Unauthorized,7598
+17,428,2025-05-30,Unauthorized,7598
+18,463,2025-06-07,Duplicate billing,1299
+19,530,2025-03-19,Duplicate billing,1299
+20,535,2025-05-15,Duplicate billing,1299
+21,566,2025-06-24,Unauthorized,5499
+22,582,2025-04-18,Unauthorized,2598
+23,607,2025-06-20,Unauthorized,2598
+24,611,2025-01-28,Item not received,598
+25,630,2025-03-18,Unauthorized,3799
+26,662,2025-02-02,Unauthorized,5499
+27,679,2025-03-24,Duplicate billing,598
+28,688,2025-05-17,Duplicate billing,1198
+29,806,2025-06-09,Duplicate billing,1598
+30,846,2025-04-25,Item not received,1299
+31,851,2025-06-15,Item not received,299
+32,869,2025-06-28,Duplicate billing,299
+33,903,2025-04-18,Duplicate billing,299
+34,913,2025-06-03,Unauthorized,5499
+35,960,2025-06-18,Duplicate billing,299
+36,980,2025-06-23,Unauthorized,5499
+37,1004,2025-03-24,Duplicate billing,1198
+38,1010,2025-06-24,Item not received,1299
+39,1037,2025-03-24,Duplicate billing,799
+40,1068,2025-03-28,Unauthorized,5499
+41,1094,2025-04-16,Unauthorized,2598
+42,1111,2025-02-26,Duplicate billing,1198
+43,1141,2025-04-13,Unauthorized,5499

@@ -1,0 +1,16 @@
+merchant_id,merchant_name,category,city
+1,Grocery Hub 01,Grocery,Delhi
+2,Travel Hub 02,Travel,Pune
+3,Electronics Hub 03,Electronics,Delhi
+4,Dining Hub 04,Dining,Delhi
+5,Fashion Hub 05,Fashion,Mumbai
+6,Grocery Hub 06,Grocery,Mumbai
+7,Travel Hub 07,Travel,Delhi
+8,Electronics Hub 08,Electronics,Pune
+9,Dining Hub 09,Dining,Mumbai
+10,Fashion Hub 10,Fashion,Pune
+11,Grocery Hub 11,Grocery,Gurugram
+12,Travel Hub 12,Travel,Pune
+13,Electronics Hub 13,Electronics,Pune
+14,Dining Hub 14,Dining,Gurugram
+15,Fashion Hub 15,Fashion,Gurugram
